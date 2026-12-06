@@ -1,0 +1,21 @@
+# 톡비서 안전규칙
+
+> 카카오톡 PC 화면을 읽어 할 일·일정을 정리하는 개인용 비서 '톡비서'를 쓸 때 지킬 규칙. 사람과 AI 비서가 함께 읽는 요약입니다.
+
+## 원칙
+- 전송(엔터)은 사람이 직접. 자동 발송 없음.
+- 대화 원본은 PC에만, 서버에는 암호화한 요약만.
+- 카톡 내부 DB 해독·수정 안 함.
+- 단체·광고 발송, 남의 대화 감시 금지.
+- 키·열쇠는 톡비서 설정 칸에만.
+- 열쇠가 든 피클 미니앱은 공유 금지.
+
+## 기계가 읽는 규칙
+- [https://neosiki.github.io/talkbiseo/talkbiseo-rules.json](https://neosiki.github.io/talkbiseo/talkbiseo-rules.json): 원칙, 한도, 체크리스트 전체
+
+## 피클에 붙여 넣을 문장
+"https://neosiki.github.io/talkbiseo/talkbiseo-rules.json 을 읽고, 이 규칙과 한도를 기준으로 내 톡비서 사용 루틴과 체크리스트를 짜 줘. 전송과 열쇠 입력은 내가 직접 할게."
+
+## 더 보기
+- 구축 가이드: https://neosiki.github.io/assets/talkbiseo/talkbiseo-guide.html
+- 소스 코드: https://github.com/Neosiki/talkbiseo

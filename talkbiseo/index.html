@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>톡비서 안전규칙 DB</title>
+<style>body{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;line-height:1.7;color:#111}h1{font-size:26px}code,.box{background:#f4f4f0;border:1px solid #ddd;border-radius:8px}.box{padding:14px;margin:12px 0;word-break:break-all}button{border:1.5px solid #111;background:#ffe14d;padding:6px 14px;border-radius:6px;font-weight:700;cursor:pointer}a{color:#111}li{margin:4px 0}</style></head>
+<body>
+<h1>톡비서 안전규칙 DB</h1>
+<p>카카오톡 PC를 읽어 할 일·일정을 정리하는 개인용 비서 <b>톡비서</b>를 쓸 때 지킬 규칙을, AI 비서(피클 등)가 읽을 수 있는 파일로 열어 두었습니다. 로그인·결제 없이 누구나 읽을 수 있습니다.</p>
+<h2>피클에 붙여 넣을 문장</h2>
+<div class="box" id="prompt">https://neosiki.github.io/talkbiseo/talkbiseo-rules.json 을 읽고, 이 규칙과 한도를 기준으로 내 톡비서 사용 루틴과 체크리스트를 짜 줘. 전송과 열쇠 입력은 내가 직접 할게.</div>
+<button onclick="navigator.clipboard.writeText(document.getElementById('prompt').innerText).then(()=>{this.textContent='복사됨'})">문장 복사</button>
+<h2>파일</h2>
+<ul>
+<li><a href="llms.txt">llms.txt</a>: 사람과 AI가 함께 읽는 한 장 요약</li>
+<li><a href="talkbiseo-rules.json">talkbiseo-rules.json</a>: 원칙 6개, 한도 6개, 체크리스트 3종</li>
+</ul>
+<h2>원칙</h2>
+<ul>
+<li>전송(엔터)은 사람이 직접. 자동 발송 없음.</li>
+<li>대화 원본은 PC에만, 서버에는 암호화한 요약만.</li>
+<li>카톡 내부 데이터베이스 해독·수정 안 함.</li>
+<li>단체·광고 발송, 남의 대화 감시 금지.</li>
+<li>키·열쇠는 톡비서 설정 칸에만.</li>
+<li>열쇠가 든 피클 미니앱은 공유 금지.</li>
+</ul>
+<p style="font-size:13px;color:#666">계정 정지가 없음을 보장하지 않습니다. 카카오·피클 정책이 바뀌면 갱신합니다. · <a href="../#talkbiseo">톡비서 소개</a> · <a href="../assets/talkbiseo/talkbiseo-guide.html">구축 가이드</a> · <a href="https://github.com/Neosiki/talkbiseo">GitHub</a></p>
+</body></html>
