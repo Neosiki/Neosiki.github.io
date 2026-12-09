@@ -15,3 +15,4 @@ node_modules/
 
 # 저장소 안에 들어온 별개 프로젝트
 public-apis-4Kr/
+*.tmp.mp4
